@@ -27,6 +27,7 @@ React와 TypeScript를 중심으로 웹 서비스를 만들고 있습니다.
 | **Harnest** | Goal-oriented AI Harness | `React` `AI Agent` | [↗](https://github.com/NiceTry3675/OSS_Harnest) |
 | **Evacuation Simulator** | Minecraft × AI × IoT 재난 대피 시뮬레이션 | `MediaPipe` `MQTT` `Minecraft` | [↗](https://github.com/ABC-Hackathon25/evacuation-simulator) |
 | **얼마야** | OCR 기반 메뉴별 정산 웹 서비스 | `React` `TypeScript` `Supabase` | [↗](https://github.com/KimJongHyun2/ulmaya) |
+| **한신꿈길** | 학교 지역 상생 프로젝트 | `React` `TypeScript` `Supabase` `Tailwind CSS` | 진행중 |
 
 <br/>
 
