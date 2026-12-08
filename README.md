@@ -9,12 +9,8 @@ React와 TypeScript를 중심으로 웹 서비스를 만들고 있습니다.
 
 <br/>
 
-<a href="https://github.com/KimJongHyun2">
-  <img src="https://img.shields.io/badge/GitHub-KimJongHyun2-181717?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<a href="https://jonglab.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-jonglab-245E49?style=flat-square"/>
-</a>
+<a href="https://github.com/KimJongHyun2"><img src="https://img.shields.io/badge/GitHub-KimJongHyun2-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://jonglab.vercel.app"><img src="https://img.shields.io/badge/Visit-My_Portfolio-000000?style=flat-square"/></a>
 
 <br/>
 
